@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm  Lynne Shanyisa 
 
-<!--
-**Ly-sha/Ly-sha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a student passionate about technology, creativity, and continuous learning.  
+💻 Currently learning **Python**, **GitHub**, and exploring how to build simple, useful projects.  
+🌱 I’m improving my coding skills one project at a time!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Projects
+
+Here are some of the small projects I’ve been working on:
+
+- 🧮 [Calculator](https://github.com/Ly-sha/calculator) — A simple Python calculator that performs basic arithmetic operation
+
+
+---
+
+### 🧠 What I’m Learning
+
+- Python basics 🐍  
+- Using Git & GitHub for version control  
+- Building beginner-friendly apps and automations  
+- HTML & CSS for personal web projects
+
+---
+
+### 💬 Let’s Connect!
+
+- 📧 Email: lynneshanyisa721@gmail.com 
+- 💼 LinkedIn: [Lynne Shanyisa ](https://www.linkedin.com)  
+- 🌍 Portfolio (coming soon!)
+
+---
+
+⭐ **Fun fact:** I believe small steps in coding lead to big skills — consistency is the key!
